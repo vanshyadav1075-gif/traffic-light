@@ -1,0 +1,11 @@
+#Traffic light project
+
+light = input("ENter traffic light color (red,yellow,green): ")
+if light == "red":
+    print("stop")
+elif light == "yellow":
+    print("Get Ready")
+elif light == "green":
+    print("Go")
+else: 
+    print("invalid light color!")
